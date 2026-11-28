@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+study/data/*
+!study/data/.gitkeep
+*.zip
+study/paper/*.aux
+study/paper/*.log
+study/paper/*.out
